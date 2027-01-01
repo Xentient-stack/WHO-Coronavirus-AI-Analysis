@@ -1,0 +1,4 @@
+disease,first_identified_year,estimated_cfr_percent,primary_transmission,global_cases_reported,global_deaths_reported,regions_affected
+SARS,2002,9.6,Respiratory droplets & close contact,8096,774,29
+MERS,2012,37.0,Zoonotic (camels) & nosocomial,2649,943,27
+COVID-19,2019,0.9,Respiratory droplets & aerosols,776000000,7060000,200+
